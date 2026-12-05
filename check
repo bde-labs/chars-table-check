@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Run the offline tests. Writes no file (python3 -B), needs no network or xlrd.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest -q tests.test_chars_table_check
+set +e
+python3 -B -m chars_table_check >/dev/null 2>&1
+code=$?
+set -e
+if [ "$code" -ne 2 ]; then
+  echo "check: running with no arguments should exit 2, got $code" >&2
+  exit 1
+fi
+echo "check: OK"
