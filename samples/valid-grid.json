@@ -1,0 +1,23 @@
+[
+  {
+    "workbook": "synthetic_sample.xls",
+    "sheet": "Demo",
+    "rows": [
+      ["Made-up houses completed by kind", "", "", "", "", "", ""],
+      ["(Invented numbers for a sample)", "", "", "", "", "", ""],
+      ["", "", "", "", "", "", ""],
+      ["Year", "Number of houses", "", "", "Percent distribution", "", ""],
+      ["", "Total", "Alpha", "Beta", "Total", "Alpha", "Beta"],
+      ["", "United States", "", "", "", "", ""],
+      [2023, 400, 240, 160, 100, 60, 40],
+      ["", "Northeast", "", "", "", "", ""],
+      [2023, 100, 60, 40, 100, 60, 40],
+      ["", "Midwest", "", "", "", "", ""],
+      [2023, 100, 60, 40, 100, 60, 40],
+      ["", "South", "", "", "", "", ""],
+      [2023, 100, 60, 40, 100, 60, 40],
+      ["", "West", "", "", "", "", ""],
+      [2023, 100, 60, 40, 100, 60, 40]
+    ]
+  }
+]

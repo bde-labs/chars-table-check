@@ -1,0 +1,2 @@
+# Only needed to read real .xls workbooks. The tests and --grid-json need nothing.
+xlrd==2.0.2
